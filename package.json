@@ -42,5 +42,12 @@
   "browserslist": [
     "> 1%",
     "last 2 versions"
-  ]
+  ],
+  "overrides": {
+    "compression": "^1.8.2",
+    "node-forge": "^1.4.4",
+    "cross-spawn@<7": "^6.0.10",
+    "cross-spawn@>=7": "^7.1.2",
+    "decode-uri-component": "^0.2.2"
+  }
 }
